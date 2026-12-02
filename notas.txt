@@ -1,2 +1,2 @@
 Linha 1
-Linha 2 - alteração na Teste1
+Linha 2 - conflito corrigido manualmente
